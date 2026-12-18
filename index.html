@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>408 复习站 · 笔记 + 习题</title>
+  <meta name="description" content="408 个人复习单页应用：四科章节笔记可增删改，例题与课后习题可作答，数据保存在本机浏览器。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-subject="">
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#/" aria-label="返回首页">
+        <span class="brand-mark">408</span>
+        <span class="brand-name">复习站</span>
+      </a>
+      <nav class="topnav" aria-label="科目导航">
+        <a href="#/ds" data-nav="ds">数据结构</a>
+        <a href="#/co" data-nav="co">计组</a>
+        <a href="#/os" data-nav="os">操作系统</a>
+        <a href="#/cn" data-nav="cn">计网</a>
+      </nav>
+      <a class="hdr-stat" id="hdr-progress" href="#/" title="总体刷题进度">已刷 0 / 0</a>
+    </div>
+  </header>
+
+  <main id="app" class="wrap app"></main>
+
+  <footer class="foot wrap">
+    <span>笔记与作答保存在当前浏览器的 localStorage，清除站点数据会一并清空。</span>
+    <span>种子题目来源：严蔚敏 / 唐朔飞 / 汤小丹 / 谢希仁教材例题与课后题、408 真题及 408-review。</span>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/md.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/data-ds.js"></script>
+  <script src="js/data-co.js"></script>
+  <script src="js/data-os.js"></script>
+  <script src="js/data-cn.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
